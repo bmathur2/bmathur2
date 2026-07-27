@@ -1,6 +1,20 @@
 # 💫 About Me:
-I'm working as Sr. UI frontend Developer with Analytix Business Solution<br>I'm from India
+**Frontend Developer | Web Accessibility Expert (WCAG 2.2, ADA, Section 508, EAA)**
 
+I help businesses build fast, responsive, and accessible websites and web applications that work for everyone.
+
+With 13+ years of experience in frontend development, I specialise in:
+
+* Frontend Development (HTML, CSS, JavaScript, Angular, React)
+* Responsive & Pixel-Perfect UI Development
+* Website Accessibility (WCAG 2.1/2.2, ADA, Section 508, EAA)
+* Accessibility Audits & Remediation
+* WordPress & Custom Website Development
+* UI/UX Implementation from Figma, Adobe XD & PSD
+
+If you're looking for a Frontend Developer or a Web Accessibility Expert for your project, I'd be happy to help.
+
+📩 Contact me to discuss your project or hire me on Upwork - https://www.upwork.com/freelancers/bmathur
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/bantimathur) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/bmathur2@gmail.com) 
